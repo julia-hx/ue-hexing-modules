@@ -1,0 +1,17 @@
+// Copyright @julia.hx - all rights reserved.
+
+#pragma once
+
+#include "Factories/Factory.h"
+#include "HexingPulseTokenFactory.generated.h"
+
+UCLASS()
+class HEXINGCOREEDITOR_API UHexingPulseTokenFactory : public UFactory
+{
+	GENERATED_BODY()
+
+public:
+	UHexingPulseTokenFactory();
+	UObject* FactoryCreateNew(UClass* Class, UObject* InParent, FName Name, EObjectFlags Flags, UObject* Context, FFeedbackContext* Warn);
+	virtual bool ShouldShowInNewMenu() const override;
+};
