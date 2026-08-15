@@ -1,4 +1,4 @@
-// Copyright @julia.hx - all rights reserved.
+// written by @julia.hx - published under MIT license
 
 #pragma once
 #include <Engine/DeveloperSettings.h>

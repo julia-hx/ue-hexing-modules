@@ -1,4 +1,4 @@
-// Copyright @julia.hx - all rights reserved.
+// written by @julia.hx - published under MIT license
 
 #include "HexingCoreEditor.h"
 #include <Interfaces/IPluginManager.h>

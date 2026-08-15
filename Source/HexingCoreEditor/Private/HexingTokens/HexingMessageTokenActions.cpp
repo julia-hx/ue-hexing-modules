@@ -1,4 +1,4 @@
-// Copyright @julia.hx - all rights reserved.
+// written by @julia.hx - published under MIT license
 
 #include "HexingTokens/HexingMessageTokenActions.h"
 #include "HexingCore/Public/HexingTokens/HexingMessageToken.h"
